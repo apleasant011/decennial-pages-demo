@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Decennial Group - Executive Overview</title>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;600&display=swap" rel="stylesheet">
     <style>
         * {
             margin: 0;
@@ -12,7 +13,7 @@
         }
 
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: 'Work Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background: white;
             line-height: 1.6;
             color: #333;
@@ -42,9 +43,13 @@
         }
 
         .logo-nav {
-            font-size: 1.5rem;
-            font-weight: bold;
-            color: #4A3B5C;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-nav img {
+            height: 40px;
+            width: auto;
         }
 
         .nav-links {
@@ -86,14 +91,22 @@
 
         .hero-text h1 {
             font-size: 4rem;
-            font-weight: 300;
+            font-weight: 300; /* Work Sans Light */
             margin-bottom: 20px;
             letter-spacing: 2px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .hero-text h1 img {
+            height: 60px;
+            width: auto;
         }
 
         .hero-subtitle {
             font-size: 2.5rem;
-            font-weight: 600;
+            font-weight: 600; /* Work Sans Semi Bold */
             color: #F4C430;
             margin-bottom: 40px;
         }
@@ -141,7 +154,7 @@
 
         .section-title {
             font-size: 3rem;
-            font-weight: 300;
+            font-weight: 300; /* Work Sans Light */
             color: #4A3B5C;
             margin-bottom: 20px;
         }
@@ -173,7 +186,7 @@
             font-size: 2rem;
             color: #4A3B5C;
             margin-bottom: 25px;
-            font-weight: 600;
+            font-weight: 600; /* Work Sans Semi Bold */
         }
 
         .summary-card p {
@@ -234,7 +247,7 @@
             color: #666;
             text-transform: uppercase;
             letter-spacing: 1px;
-            font-weight: 600;
+            font-weight: 600; /* Work Sans Semi Bold */
         }
 
         /* Track Record */
@@ -459,9 +472,15 @@
         }
 
         .footer-logo {
-            font-size: 2rem;
-            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
             margin-bottom: 20px;
+        }
+
+        .footer-logo img {
+            height: 50px;
+            width: auto;
         }
 
         .footer-text {
@@ -535,7 +554,9 @@
     <!-- Fixed Header -->
     <header class="header">
         <div class="nav-container">
-            <div class="logo-nav">DECENNIAL GROUP</div>
+            <div class="logo-nav">
+                <img src="Decennial Logo.png" alt="Decennial Group">
+            </div>
             <nav class="nav-links">
                 <a href="#hero">Home</a>
                 <a href="#executive-summary">Overview</a>
@@ -549,7 +570,7 @@
     <section id="hero" class="hero">
         <div class="hero-content">
             <div class="hero-text">
-                <h1>DECENNIAL GROUP</h1>
+                <h1><img src="Decennial Logo White.png" alt="Decennial Group"></h1>
                 <div class="hero-subtitle">DYFFERENT. BETTER.</div>
                 <p class="hero-description">
                     A multi-strategy investment and asset manager solving the largest challenges at the center of energy, critical infrastructure, and real estate. We bridge the growing divide between evolving customer needs, developer capabilities, investor expectations, and community responsibility.
@@ -778,7 +799,9 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="footer-content">
-            <div class="footer-logo">DECENNIAL GROUP</div>
+            <div class="footer-logo">
+                <img src="Decennial Logo White.png" alt="Decennial Group">
+            </div>
             <p class="footer-text">
                 A multi-strategy investment and asset manager focused on energy, critical infrastructure, and real estate.
             </p>
